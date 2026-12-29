@@ -1,6 +1,10 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "reports": [
+    {
+      "date": "2026-12-29",
+      "summary": "Edición extraordinaria del 29 de diciembre de 2026 — actualización a petición del usuario, cuatro casos nuevos del 22 al 28 de diciembre."
+    },
     {
       "date": "2026-12-28",
       "summary": "Informe del 28 de diciembre de 2026"
@@ -15,6 +19,273 @@
     }
   ],
   "campaigns": [
+    {
+      "id": "ce-europa-copa-segmentacion-2026",
+      "title": "El CE Europa segmenta la venta de entradas para recibir al Real Madrid",
+      "organization": "CE Europa",
+      "country": "España",
+      "category": "Segmentación y automatización",
+      "reportDate": "2026-12-29",
+      "dateLabel": "23–28 dic 2026 — Venta activada el 28 de diciembre",
+      "summary": "El club organiza la demanda de un partido de Copa mediante prioridad para socios antiguos, acceso identificado y sorteos separados para altas recientes y fútbol base.",
+      "how": "El club comunicó el 23 de diciembre que organizaría tres vías de acceso para un partido de aforo limitado. Los socios dados de alta hasta el 17 de diciembre pueden comprar una entrada identificándose en su área personal; los socios protectores disponen de una prereserva durante un plazo específico.\n\nLos socios con alta desde el 18 de diciembre, incluidos los que se incorporen antes de cerrar las inscripciones, y los integrantes del fútbol base y la escuela tienen sorteos diferenciados. Los ganadores recibirán un correo y dispondrán de 24 horas para pagar; las entradas no abonadas pasarán al siguiente de la lista. La venta y las inscripciones se abrieron el 28 de diciembre.",
+      "results": "El club ha comunicado un aforo máximo de 3.420 personas para el partido. Es una restricción de capacidad, no una cifra de ventas ni de conversión. Todavía no hay resultados publicados sobre registros, participación en sorteos, nuevas altas ni ingresos.",
+      "analysis": "El interés CRM es transformar una regla comercial en segmentos verificables: antigüedad de socio, tipo de abono y vínculo con la escuela. Al distinguir prioridad y sorteo, el club puede comunicar a cada grupo su proceso específico. El plazo de compra y la reasignación hacen posible medir el embudo de invitación, pago y liberación de inventario.",
+      "facts": [
+        {
+          "value": "3",
+          "label": "vías de asignación"
+        },
+        {
+          "value": "24 h",
+          "label": "plazo de pago de ganadores"
+        },
+        {
+          "value": "3.420",
+          "label": "aforo máximo anunciado"
+        }
+      ],
+      "url": "https://www.ceeuropa.cat/ja-disponibles-les-entrades-de-copa-per-a-socis-es/",
+      "image": "https://www.ceeuropa.cat/wp-content/uploads/2026/12/entrades-ja-disponibles-1920x1080.webp",
+      "imageCredit": "Creatividad de apertura de venta del CE Europa",
+      "gallery": [
+        {
+          "url": "https://www.ceeuropa.cat/wp-content/uploads/2026/12/entrades-ja-disponibles-1920x1080.webp",
+          "caption": "Apertura oficial de la venta para socios",
+          "source": "https://www.ceeuropa.cat/ja-disponibles-les-entrades-de-copa-per-a-socis-es/"
+        },
+        {
+          "url": "https://www.ceeuropa.cat/wp-content/uploads/2026/12/infoentradesweb.webp",
+          "caption": "Material original sobre condiciones de acceso",
+          "source": "https://www.ceeuropa.cat/informacio-sobre-les-entrades-de-leuropa-reial-madrid/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Condiciones de venta y sorteos",
+          "url": "https://www.ceeuropa.cat/informacio-sobre-les-entrades-de-leuropa-reial-madrid/"
+        },
+        {
+          "label": "Aforo y distribución oficial",
+          "url": "https://www.ceeuropa.cat/aforament-i-distribucio-del-nou-sardenya-contra-el-real-madrid/"
+        }
+      ],
+      "idea": "En partidos de demanda excepcional, mostrar en el área personal el derecho de acceso correspondiente a cada perfil y el plazo de compra o inscripción.",
+      "steps": [
+        "Definir la elegibilidad y publicar las reglas antes de abrir la venta.",
+        "Identificar al usuario y mostrar solo las opciones correspondientes a su segmento.",
+        "Comunicar confirmación, vencimiento de reserva y reasignación."
+      ],
+      "kpi": "Conversión por segmento, tiempo hasta el pago, porcentaje de reservas vencidas y entradas reasignadas.",
+      "concept": {
+        "title": "Tu acceso a entradas",
+        "type": "Ticketing",
+        "items": [
+          {
+            "label": "Tu grupo (ejemplo)",
+            "value": "Socio con prioridad"
+          },
+          {
+            "label": "Estado",
+            "value": "Compra disponible"
+          },
+          {
+            "label": "Reserva",
+            "value": "Finaliza en 24 h (ejemplo)"
+          }
+        ]
+      },
+      "color": "#003cab"
+    },
+    {
+      "id": "tottenham-fan-voice-forums-2026",
+      "title": "El Tottenham anuncia una plataforma de escucha permanente",
+      "organization": "Tottenham Hotspur",
+      "country": "Reino Unido",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-29",
+      "dateLabel": "23 dic 2026 — Anuncio de plataforma para 2027",
+      "summary": "El club amplía sus foros de aficionados con participación online y anuncia una plataforma de investigación y diálogo durante toda la temporada.",
+      "how": "Tottenham celebró dos foros diferenciados: uno sobre la estrategia del club y otro sobre cuestiones deportivas. Antes de los encuentros, recogió prioridades mediante una encuesta; durante el evento se admitieron preguntas de los asistentes. Por primera vez los seguidores pudieron seguir los foros también en directo online.\n\nEl comunicado del 23 de diciembre anuncia una plataforma online que aún no ha sido lanzada. Permitirá participar en encuestas, estudios y otras consultas de forma recurrente. La intención declarada es conocer tanto puntos de acuerdo como diferencias entre grupos y explicar después cómo se incorporan las aportaciones a las decisiones.",
+      "results": "Según el club, el 74% de los encuestados antes del foro quería conocer la estrategia y el futuro del club y el 57,4% quería conocer más oportunidades de participación. Son resultados de la encuesta previa, no de la nueva plataforma. No se han publicado usuarios, tasa de participación o resultados de la plataforma, que sigue pendiente de lanzamiento.",
+      "analysis": "La escucha deja de depender exclusivamente de una encuesta anual. Consultas cortas vinculadas a la identidad del aficionado permiten conocer cambios de percepción y distinguir necesidades por perfil. Es crucial explicar qué se ha hecho a partir de las respuestas para cerrar el ciclo de feedback, y separar la investigación de la autorización para comunicaciones comerciales.",
+      "facts": [
+        {
+          "value": "2",
+          "label": "foros diferenciados"
+        },
+        {
+          "value": "74%",
+          "label": "interés por estrategia, encuesta previa"
+        },
+        {
+          "value": "57,4%",
+          "label": "interés por participación, encuesta previa"
+        }
+      ],
+      "url": "https://www.tottenhamhotspur.com/news/1272168/our-fan-forums-what-we-discussed-and-whats-next-for-supporters",
+      "image": "https://resources.thfc.pulselive.com/thfc/photo/2026/12/17/6a04921d-a08f-43ed-a587-7f5cf89cfba5/Fan-Forum-17-Dec-1.jpg",
+      "imageCredit": "Fotografía oficial del foro de aficionados, no de la futura plataforma",
+      "gallery": [
+        {
+          "url": "https://resources.thfc.pulselive.com/thfc/photo/2026/12/17/6a04921d-a08f-43ed-a587-7f5cf89cfba5/Fan-Forum-17-Dec-1.jpg",
+          "caption": "Foros de aficionados celebrados en diciembre",
+          "source": "https://www.tottenhamhotspur.com/news/1272168/our-fan-forums-what-we-discussed-and-whats-next-for-supporters"
+        }
+      ],
+      "sources": [],
+      "idea": "Un panel voluntario de aficionados con encuestas breves, temas abiertos y un espacio donde consultar las conclusiones de las consultas anteriores.",
+      "steps": [
+        "Invitar a los distintos perfiles a participar voluntariamente.",
+        "Alternar preguntas breves con consultas temáticas y analizar respuestas por grupo sin revelar datos individuales.",
+        "Compartir las conclusiones y las acciones acordadas."
+      ],
+      "kpi": "Participación recurrente, representatividad por perfil, porcentaje de consultas cerradas con respuesta y evolución de satisfacción.",
+      "concept": {
+        "title": "Tu opinión cuenta",
+        "type": "Encuestas",
+        "items": [
+          {
+            "label": "Consulta abierta",
+            "value": "Experiencia de partido"
+          },
+          {
+            "label": "Duración",
+            "value": "2 minutos (ejemplo)"
+          },
+          {
+            "label": "Última consulta",
+            "value": "Ver conclusiones"
+          }
+        ]
+      },
+      "color": "#002f68"
+    },
+    {
+      "id": "coventry-kick-it-ticket-2026",
+      "title": "El Coventry recupera un reto de puntería para abonados",
+      "organization": "Coventry City FC",
+      "country": "Reino Unido",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-29",
+      "dateLabel": "22 dic 2026 — Relanzamiento desde el 27 de diciembre",
+      "summary": "Un único formulario inscribe a los abonados en un sorteo para competir en el descanso de los partidos y obtener premios de creciente valor.",
+      "how": "Coventry recupera Kick it for a Ticket, con inicio anunciado para el partido del 27 de diciembre. La inscripción gratuita se realiza una sola vez; la persona inscrita permanece en el sorteo de cada encuentro elegible hasta ser elegida. El club selecciona al azar un participante por partido y le contacta por email y teléfono, con 24 horas para confirmar.\n\nEl juego consiste en tres lanzamientos de dificultad creciente. Un acierto permite obtener un premio: un vale de tienda de 50 libras, una experiencia de simulación de carreras o una mejora de hospitalidad. El participante puede quedarse con lo ganado o seguir; si falla, pierde los premios de esa sesión. La promoción está reservada a abonados mayores de edad residentes en el Reino Unido; nadie puede ser seleccionado más de una vez durante la temporada.",
+      "results": "El comunicado describe la mecánica y el calendario de reactivación, pero no facilita cifra de inscritos, participación por partido, redenciones, impacto en asistencia o resultados comerciales.",
+      "analysis": "El formulario único reduce fricción y ofrece un incentivo a lo largo de toda la temporada, no únicamente en una fecha. La actividad presencial puede vincularse a una participación digital identificada y proporcionar visibilidad a un patrocinador. No hay evidencia publicada de que aumente renovaciones ni asistencia; estos impactos tendrían que medirse.",
+      "facts": [
+        {
+          "value": "1",
+          "label": "inscripción por temporada"
+        },
+        {
+          "value": "3",
+          "label": "intentos de dificultad creciente"
+        },
+        {
+          "value": "£50",
+          "label": "vale del primer premio"
+        }
+      ],
+      "url": "https://www.ccfc.co.uk/news/2026/december/22/kick-it-for-a-ticket-is-back--your-chance-to-score-at-half-time",
+      "image": "",
+      "imageCredit": "",
+      "gallery": [],
+      "sources": [],
+      "idea": "Crear una convocatoria recurrente de retos de habilidad en el descanso y ofrecer inscripción previa gratuita mediante un perfil identificado.",
+      "steps": [
+        "Publicar las condiciones, fechas elegibles y formulario de participación.",
+        "Seleccionar al participante y automatizar la confirmación y sustitución de suplentes.",
+        "Registrar la participación y la utilización del premio con autorización adecuada."
+      ],
+      "kpi": "Tasa de inscripción, confirmaciones, recurrencia, premios utilizados y satisfacción del participante.",
+      "concept": {
+        "title": "Reto del descanso",
+        "type": "Gamificación",
+        "items": [
+          {
+            "label": "Inscripción",
+            "value": "Abierta a abonados (ejemplo)"
+          },
+          {
+            "label": "Premio",
+            "value": "Experiencia de club"
+          },
+          {
+            "label": "Estado",
+            "value": "Participación confirmada (ejemplo)"
+          }
+        ]
+      },
+      "color": "#3988b9"
+    },
+    {
+      "id": "newcastle-nust-annual-survey-2026",
+      "title": "La asociación de aficionados del Newcastle mide la evolución del sentimiento",
+      "organization": "Newcastle United Supporters Trust",
+      "country": "Reino Unido",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-29",
+      "dateLabel": "28 dic 2026 — Informe independiente de la asociación de aficionados",
+      "summary": "La asociación publica su barómetro anual de 1.282 respuestas y compara preocupaciones sobre precios, comunicación, entradas y experiencia en el estadio.",
+      "how": "La asociación de aficionados NUST publica su encuesta anual acompañada de un informe completo y un resumen de una página. El estudio recoge opiniones sobre el precio de los abonos, las entradas digitales y de visitante, la condición de socio, el estadio, el equipo femenino y la relación con el club.\n\nEl informe compara indicadores con el ejercicio anterior y recoge comentarios cualitativos. Es una iniciativa de la asociación de aficionados, no una encuesta oficial del club. Los resultados permiten detectar dónde ha cambiado el sentimiento, aunque debe tenerse en cuenta que las respuestas son de participantes voluntarios.",
+      "results": "NUST informa de 1.282 respuestas, aproximadamente el 10% de su afiliación. La preocupación por el precio de los abonos pasó del 49% al 61% y la preocupación por el precio de las entradas generales para Mags Members, del 50% al 62%. El 65% considera que el ambiente ha empeorado. Estos resultados describen la muestra de la asociación, no necesariamente a toda la afición.",
+      "analysis": "Un barómetro con preguntas estables y series temporales ayuda a distinguir una variación puntual de un cambio sostenido. Combinar indicadores con respuestas abiertas permite priorizar causas y acciones, y contrastar los resultados entre perfiles. Una muestra autoseleccionada debe interpretarse con cautela y acompañarse de metodología y tasa de respuesta.",
+      "facts": [
+        {
+          "value": "1.282",
+          "label": "respuestas de la encuesta"
+        },
+        {
+          "value": "61%",
+          "label": "preocupación por precio del abono"
+        },
+        {
+          "value": "65%",
+          "label": "percibe peor ambiente"
+        }
+      ],
+      "url": "https://nufctrust.co.uk/news/nust-annual-survey-2026/",
+      "image": "",
+      "imageCredit": "",
+      "gallery": [],
+      "sources": [
+        {
+          "label": "Informe completo de NUST",
+          "url": "https://www.canva.com/design/DAHLgkl0r5k/4wSkCGlSpCrg8NQb_uP-8g/view"
+        },
+        {
+          "label": "Resumen de una página",
+          "url": "https://www.canva.com/design/DAHOoz6eFrA/EWHftV88kdfdrLzey9YvYA/view"
+        }
+      ],
+      "idea": "Mantener un barómetro de satisfacción con un núcleo de preguntas estable y consultas breves complementarias entre ediciones.",
+      "steps": [
+        "Definir indicadores comparables y segmentos de respuesta.",
+        "Publicar el tamaño de muestra y las limitaciones junto a las tendencias.",
+        "Asignar responsables a las conclusiones y comunicar avances."
+      ],
+      "kpi": "Tasa de respuesta, participación por segmento, variación interanual de satisfacción y seguimiento de acciones acordadas.",
+      "concept": {
+        "title": "Barómetro de la afición",
+        "type": "Encuestas",
+        "items": [
+          {
+            "label": "Experiencia de partido",
+            "value": "Encuesta breve"
+          },
+          {
+            "label": "Prioridad",
+            "value": "Elige un aspecto a mejorar"
+          },
+          {
+            "label": "Resultados",
+            "value": "Consultar evolución (ejemplo)"
+          }
+        ]
+      },
+      "color": "#333f4d"
+    },
     {
       "id": "palermo-pinkers",
       "title": "El programa de fidelización Pinkers del Palermo",
