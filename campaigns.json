@@ -1,0 +1,617 @@
+{
+  "updatedAt": "2026-12-28",
+  "reports": [
+    {
+      "date": "2026-12-28",
+      "summary": "Informe del 28 de diciembre de 2026"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Informe del 21 de diciembre de 2026"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Informe del 14 de diciembre de 2026"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "palermo-pinkers",
+      "title": "El programa de fidelización Pinkers del Palermo",
+      "organization": "Palermo FC",
+      "country": "Italia",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-28",
+      "dateLabel": "23 dic 2026 — Nueva activación",
+      "summary": "El club reactiva su programa de recompensas con concursos mensuales de camisetas firmadas y subastas solidarias. Pinkers lleva la relación con el aficionado más allá del día de partido.",
+      "how": "Pinkers se lanzó el 8 de octubre y funciona con dos saldos distintos. Los puntos se gastan en premios, productos, experiencias y recompensas digitales. La experiencia (XP) determina el nivel durante la temporada, por lo que canjear un premio no supone perder el estatus. Los niveles oficiales son Supporter (0–9.999 XP), Pro (10.000–24.999), Champion (25.000–39.999) y Legend (desde 40.000 XP).\n\nEl programa premia comportamientos muy diferentes: quizzes, pronósticos, votaciones, check-in en partidos de casa y fuera, compras online y escaneo del recibo de la tienda física. También ofrece insignias digitales, wallpapers y un programa de referidos. Al registrarse se reciben 150 XP y 250 puntos. Por cada referido válido se obtienen 200 XP y 150 puntos, con un límite de ocho amigos por temporada.\n\nEl 23 de diciembre el club anunció un concurso mensual para elegir una camiseta personalizada y firmada, además de subastas de dos camisetas de competición con el distintivo Pinkers, cuya recaudación se destina a proyectos sociales. El acceso puede vincularse a la cuenta existente del Palermo, sujeto a las condiciones de registro y consentimiento.",
+      "results": "El club afirma el 23 de diciembre que Pinkers ya cuenta con decenas de miles de miembros desde su lanzamiento el 8 de octubre. No ofrece una cifra exacta de altas, usuarios activos, canjes ni rentabilidad. La cobertura de prensa confirma la activación, no una auditoría de resultados.",
+      "color": "#b44b84",
+      "image": "https://assets.palermofc.com/wp-content/uploads/2026/12/Maglia_AssetGrafici_3Gennaio_1920x1060_BannerSito-1920x1060.jpg",
+      "imageCredit": "Imagen oficial de la campaña — Palermo FC",
+      "url": "https://www.palermofc.com/en/news/pinkers-win-a-rosanero-shirt",
+      "sources": [
+        {
+          "label": "Lanzamiento de Pinkers",
+          "url": "https://www.palermofc.com/en/news/palermo-launches-pinkers-the-programme-that-brings-together-and-rewards-the-rosanero-family"
+        },
+        {
+          "label": "Funcionamiento y niveles",
+          "url": "https://www.palermofc.com/en/help-centre/help-centre-pinkers"
+        },
+        {
+          "label": "Subastas y cifra de miembros",
+          "url": "https://www.palermofc.com/en/news/pinkers-in-campo-con-il-palermo-al-via-le-aste-delle-maglie"
+        }
+      ],
+      "analysis": "El verdadero interés no está únicamente en repartir puntos, sino en convertir las distintas acciones del aficionado en señales que permitan conocer su grado de implicación y ofrecerle una relación más relevante. Al separar los saldos, el club puede premiar la frecuencia y la fidelidad independientemente de los canjes. Los referidos aportan además un mecanismo de captación medible que no depende de la publicidad pagada. El club habla de decenas de miles de miembros, pero no sabemos si son usuarios activos ni el coste de las recompensas.",
+      "facts": [
+        {
+          "value": "4",
+          "label": "niveles XP"
+        },
+        {
+          "value": "+200 XP",
+          "label": "por referido válido"
+        },
+        {
+          "value": "8",
+          "label": "referidos premiados por temporada"
+        }
+      ]
+    },
+    {
+      "id": "notts-county-incrementality",
+      "title": "Notts County prueba un recordatorio por SMS",
+      "organization": "Notts County",
+      "country": "Inglaterra",
+      "category": "Segmentación y automatización",
+      "reportDate": "2026-12-28",
+      "dateLabel": "21 dic 2026 — Análisis de un caso anterior",
+      "summary": "Un análisis independiente recupera la campaña de SMS de Notts County para distinguir ventas atribuidas de ventas realmente incrementales.",
+      "how": "El Notts County, junto con Data Talks, seleccionó aficionados que habían abierto comunicaciones de venta de entradas y les envió un SMS de seguimiento con urgencia. La selección utiliza señales de intención anteriores al impacto final, evitando tratar toda la base como si tuviera la misma probabilidad de compra.\n\nEn un artículo publicado el 21 de diciembre, High Block recupera el caso para cuestionar el modelo habitual de atribución. El proveedor atribuyó más de 6.000 libras de ingresos al SMS enviado a 8.456 personas, con un coste aproximado de 304 libras. La relación ingresos/coste atribuida supera 19 veces, pero la selección de destinatarios ya predispuestos a comprar hace imposible saber qué parte compró gracias al mensaje sin grupo de control.",
+      "results": "Data Talks reporta 8.456 destinatarios, más de £6.000 en ingresos atribuidos y unos £304 de coste de SMS. Sin grupo de control publicado, no se puede atribuir causalidad.",
+      "color": "#7c879d",
+      "image": "https://leftlion.co.uk/media/pgak55im/left-lion-012.jpg?autoorient=true&format=jpg&height=720&width=1080",
+      "imageCredit": "Imagen de contexto de aficionados — LeftLion / John Anderson",
+      "url": "https://www.highblock.pro/blog/ab-testing-for-football-clubs",
+      "sources": [
+        {
+          "label": "Caso original de Data Talks",
+          "url": "https://www.datatalks.se/blog/football-ticket-email-sms-follow-up-notts-county"
+        }
+      ],
+      "analysis": "Un SMS puede aparecer como último impacto de una venta que habría ocurrido sin él. La medición correcta no consiste simplemente en contar clics, sino en comparar las ventas reales entre dos grupos equivalentes. En un experimento, el grupo A recibe el email habitual y el grupo B recibe el mismo email más el SMS. La diferencia de conversión estima el efecto adicional de ese SMS y debe valorarse junto con el margen, no solo el ingreso atribuido. El diseño debe excluir compras realizadas antes de asignar el grupo y conservar todos los registros elegibles en el denominador.",
+      "facts": [
+        {
+          "value": "8.456",
+          "label": "destinatarios SMS"
+        },
+        {
+          "value": ">6.000 £",
+          "label": "ingresos atribuidos"
+        },
+        {
+          "value": "304 £",
+          "label": "coste SMS"
+        }
+      ]
+    },
+    {
+      "id": "como-distinti",
+      "title": "Como 1907 prepara su plataforma de entradas Distinti",
+      "organization": "Como 1907 / SENT Digital",
+      "country": "Italia",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-28",
+      "dateLabel": "Diciembre 2026 — Caso recuperado",
+      "summary": "SENT Digital anuncia una plataforma de ticketing que busca conectar la identidad del aficionado con la venta, el acceso, la reventa y la relación después del partido.",
+      "how": "SENT Digital anuncia Distinti como una plataforma de ticketing que busca que el operador controle la venta inicial, la reventa y la relación con el aficionado. El planteamiento vincula la entrada a una identidad y aborda el acceso con QR rotatorio y la comunicación posterior. La entrada deja de ser un producto aislado: busca mantener una relación digital con el usuario antes y después del partido.\n\nEl anuncio también contempla coleccionables digitales relacionados con entradas utilizadas y una visión unificada del comercio. Son funcionalidades planteadas dentro de la plataforma, no resultados ya demostrados en Como 1907. La integración prevista para 2027 está sujeta al desarrollo y las aprobaciones pertinentes.",
+      "results": "No hay resultados públicos de la nueva plataforma. Algunas funcionalidades son planes de desarrollo, no un despliegue confirmado.",
+      "color": "#4d83c7",
+      "image": "https://d251ktlxwvtnkw.cloudfront.net/news/content/1797450211166_desktopCoverImage.jpg",
+      "imageCredit": "Imagen oficial — Como 1907",
+      "url": "https://comofootball.com/en/sent-digital-launches-distinti-a-new-ticketing-platform-putting-operators-in-control-of-sales-resale-and-fan-relationships/",
+      "sources": [],
+      "analysis": "El ticketing es una de las fuentes de datos de mayor valor por su relación con una intención y una compra real. Si la identidad del comprador, la del usuario que recibe una entrada y el acceso se reconcilian correctamente, el club puede diferenciar comprador habitual, asistente ocasional y acompañante. Sin permisos y estados de transferencia claros, una comunicación automática puede dirigirse a una persona que no acudió. La combinación de identidad, acceso y seguimiento pospartido es mucho más interesante que limitarse a digitalizar el PDF de la entrada."
+    },
+    {
+      "id": "efl-sage-businesses",
+      "title": "La EFL y Sage premian a los comercios locales",
+      "organization": "EFL y Sage",
+      "country": "Reino Unido",
+      "category": "Patrocinios y comunidad",
+      "reportDate": "2026-12-28",
+      "dateLabel": "6 nov 2026 — Referencia anterior recuperada",
+      "summary": "Sage y la EFL conectan comercios cercanos, aficionados y clubes en una activación de Navidad con eventos y nominaciones de negocios locales.",
+      "how": "Sage y la EFL han articulado una campaña de Navidad para poner en valor los comercios de las comunidades vinculadas a los clubes. La propuesta permite a aficionados nominar negocios cercanos y utiliza el fútbol como punto de encuentro entre pequeños empresarios, aficionados y las instituciones deportivas. El anuncio contempla una bolsa de premios de 100.000 libras y recoge activaciones de la alianza, incluido un 'Secret Santa' a escala nacional.\n\nNo se trata de una campaña de venta de entradas, sino de un ejemplo de patrocinio que ofrece participación y reconocimiento a comercios de proximidad. La cifra anunciada es la dotación del programa, no ingresos, retorno del patrocinador ni volumen de nominaciones.",
+      "results": "Se anunció una bolsa de premios de £100.000. Es un presupuesto de campaña, no ingresos ni resultado incremental.",
+      "color": "#49a67a",
+      "image": "https://cdn.exetercityfc.co.uk/sites/default/files/styles/cc_2000x1125/public/2025-07/EFL%20X%20SAGE%2016x9%20Podcast%20KV%203.jpg?h=d1cb525d&itok=6_drDXBh",
+      "imageCredit": "Creatividad de contexto de la alianza — EFL × Sage / Exeter City",
+      "url": "https://www.efl.com/news/2026/november/06/sage-celebrates-wimbledon-and-middlesbrough-businesses-as--100-000-secret-santa-opens-nationwide-/",
+      "sources": [
+        {
+          "label": "Análisis de la activación",
+          "url": "https://fcbusiness.co.uk/news/sage-efl-put-small-businesses-in-football-communities-centre-stage/"
+        }
+      ],
+      "analysis": "Una activación local puede aportar información de preferencias y zonas de influencia del club a la vez que ofrece un retorno tangible al tejido comercial. El mecanismo de nominación permite que el aficionado tenga un papel activo frente a la publicidad convencional. Conviene no convertir cada nominación en una suscripción comercial automática: cualquier comunicación de un patrocinador necesita la base legal y los avisos correspondientes.",
+      "facts": [
+        {
+          "value": "100.000 £",
+          "label": "dotación anunciada de premios"
+        }
+      ]
+    },
+    {
+      "id": "barca-best-moment",
+      "title": "La votación del mejor momento del mes en la app del Barça",
+      "organization": "FC Barcelona",
+      "country": "España",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-28",
+      "dateLabel": "27 dic 2026 — Resultado de votación",
+      "summary": "El club invita a los aficionados a escoger su momento favorito del mes mediante una votación en su app oficial.",
+      "how": "El Barcelona propone una votación recurrente en su app en la que los aficionados eligen entre cuatro momentos deportivos del mes. El club publica posteriormente cuál ha sido el favorito, cerrando un ciclo de participación y contenido editorial. En diciembre, la victoria contra el Manchester City resultó elegida según el comunicado del club.\n\nEs una mecánica sencilla: el club ya dispone de los momentos, los contenidos que los ilustran y un canal propio para recoger el voto. El resultado proporciona una nueva noticia o contenido breve que puede recuperar a quien participó, aunque el club no publica el número de votos.",
+      "results": "El club confirma el momento ganador de diciembre, pero no publica el número de votos.",
+      "color": "#6c407d",
+      "image": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg?height=750&width=1200",
+      "imageCredit": "Imagen oficial — FC Barcelona",
+      "url": "https://www.fcbarcelona.com/en/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
+      "sources": [],
+      "analysis": "La oportunidad es convertir el voto en un hábito, no limitarlo a un premio puntual. Los resultados permiten conocer qué tipos de contenido despiertan mayor interés (jugadas, goles, paradas o historias de jugadores) y ajustar recomendaciones dentro del canal propio. La elección por sí sola no acredita una preferencia estable; conviene acumular interacciones con contexto y respetar los intereses explícitos.",
+      "facts": [
+        {
+          "value": "4",
+          "label": "momentos candidatos"
+        }
+      ]
+    },
+    {
+      "id": "oviedo-oviedista",
+      "title": "El Real Oviedo estrena el portal Oviedista",
+      "organization": "Real Oviedo",
+      "country": "España",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-21",
+      "dateLabel": "10 de diciembre de 2026",
+      "summary": "Nuevo espacio digital que reúne las gestiones y ventajas de los aficionados del Real Oviedo.",
+      "how": "Oviedista es un nuevo espacio digital que reúne la relación del aficionado con el Real Oviedo bajo una cuenta. Su objetivo es concentrar gestiones, acceso al carné y servicios o ventajas y reducir la dispersión de la experiencia en diferentes puntos. El Carnet Oviedista permite a personas no abonadas mantener un vínculo con el club y prioridad en la lista de espera según sus condiciones. Los contenidos y las mecánicas de participación ofrecen razones para acceder más allá de un trámite aislado.\n\nLa propuesta interesa porque vincula servicios que cubren necesidades distintas: gestión de cuenta y carné, continuidad de la relación y beneficios del club. No se han publicado cifras de adopción, altas o uso.",
+      "results": "No se han publicado métricas de adopción ni resultados de captación.",
+      "url": "https://www.realoviedo.es/noticias/nace-oviedista-el-nuevo-portal-del-real-oviedo",
+      "image": "https://album.mediaset.es/eimg/2025/11/11/carlos-tartiere-001-jpeg-16-9-aspect-ratio-default-0_da39.jpg",
+      "imageCredit": "Imagen de contexto del Carlos Tartiere (ElDesmarque).",
+      "sources": [
+        {
+          "label": "Portal de abonados",
+          "url": "https://info.realoviedo.es/"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "El portal puede actuar como perfil de aficionado: alguien puede volver para gestionar su carné o resolver una tarea y descubrir servicios útiles sin empezar un registro nuevo. La prioridad es que la identidad y los datos sean coherentes entre los sistemas. Situar juegos, preferencias y carné en un espacio común no basta si el usuario sigue teniendo cuentas duplicadas o no puede completar una gestión."
+    },
+    {
+      "id": "liverpool-sas",
+      "title": "Liverpool acelera sus campañas automatizadas con SAS",
+      "organization": "Liverpool FC",
+      "country": "Inglaterra",
+      "category": "Segmentación y automatización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "18 de diciembre de 2026",
+      "summary": "La colaboración con SAS aplica datos de aficionados a campañas automatizadas y personalizadas.",
+      "how": "La alianza entre Liverpool FC y SAS se centra en mejorar la rapidez y la capacidad de utilizar los datos de aficionados para comunicaciones automatizadas. SAS Customer Intelligence 360 y SAS Viya aportan herramientas de gestión de audiencias, análisis, personalización y pruebas. El objetivo es que las campañas pasen de diseñarse aisladamente a aprovechar segmentos y procesos reutilizables.\n\nSAS comunica una reducción del 20% del tiempo hasta obtener valor de nuevas campañas automatizadas ('time to value'). Esta cifra no debe confundirse con un aumento del 20% de ventas ni con una mejora auditada de la conversión; se refiere a la eficiencia declarada en el caso del proveedor.",
+      "results": "SAS declara una reducción del 20% del tiempo hasta obtener valor de nuevas campañas automatizadas. Dato del proveedor, sin auditoría independiente publicada.",
+      "url": "https://www.sas.com/en_be/news/press-releases/2026/december/with-sas--liverpool-fc-strengthened-its-foundation-for-growth-in.html",
+      "image": "https://www.sas.com/en_us/news/newsroom-references/hero/_jcr_content/par/styledcontainer/par/styledcontainer_3808/par/image_copy.img.jpg/1765900810454.jpg",
+      "imageCredit": "Imagen de la alianza Liverpool FC y SAS.",
+      "sources": [
+        {
+          "label": "Acuerdo del Liverpool",
+          "url": "https://www.liverpoolfc.com/news/liverpool-fc-welcomes-sas-as-global-partner"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Un problema habitual del CRM es que cada solicitud exige definir de nuevo datos, audiencias, exclusiones y medición. La reutilización de reglas comunes reduce ese trabajo y facilita lanzar pruebas de manera controlada. El caso sugiere que antes de buscar una herramienta nueva conviene medir qué parte del lead time se pierde en briefings, preparación de segmentos, validación o integraciones.",
+      "facts": [
+        {
+          "value": "-20%",
+          "label": "tiempo hasta valor declarado por SAS"
+        }
+      ]
+    },
+    {
+      "id": "valencia-nou-mestalla",
+      "title": "Más de 10.000 abonados eligen asiento en el Nou Mestalla",
+      "organization": "Valencia CF",
+      "country": "España",
+      "category": "Personalización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "14 de diciembre de 2026",
+      "summary": "El Valencia organiza la asignación de localidades del nuevo estadio con citas personalizadas y grupos de abonados.",
+      "how": "El Valencia ha organizado la asignación de localidades del Nou Mestalla mediante citas y agrupaciones de abonados. Los aficionados pueden formar grupos, nombrar a un capitán y recibir una cita concreta por correo. El capitán consulta la información y coordina la elección de las localidades del grupo en el portal de agrupaciones.\n\nEl club comunicó 10.104 socios abonados con asiento elegido y 3.195 grupos atendidos. Entre los días 7 y 12 de diciembre registró 4.046 elecciones. Ocho de cada diez citas correspondían a grupos de dos o más personas. Son datos operativos publicados por el club, no una tasa de conversión calculada sobre toda su masa social.",
+      "results": "El club comunica 10.104 abonados con asiento elegido, 3.195 grupos atendidos y 4.046 elecciones entre el 7 y el 12 de diciembre. Ocho de cada diez citas eran de grupos de dos o más.",
+      "url": "https://www.valenciacf.com/mas-de-10000-socio-vcf-abonados-ya-han-elegido-su-asiento-en-el-nou-mestalla",
+      "image": "https://www.valenciacf.com/public/Image/2026/12/1797241681mega_Apaisada.jpg",
+      "imageCredit": "Imagen oficial del Valencia CF.",
+      "sources": [
+        {
+          "label": "Portal de agrupaciones",
+          "url": "https://agrupaciones.valenciacf.com/form"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Un traslado de estadio no es una única campaña de email. Es una secuencia de estados y decisiones en la que la información que recibe cada usuario debe ser coherente con la cita, el grupo, la disponibilidad y las gestiones ya realizadas. La unidad de decisión tampoco siempre es el abonado individual: quienes quieren sentarse juntos necesitan un recorrido que no genere conflictos entre citas o duplicidades. El CRM aporta valor si coordina esos estados y reduce el soporte por incertidumbre.",
+      "facts": [
+        {
+          "value": "10.104",
+          "label": "abonados con asiento"
+        },
+        {
+          "value": "3.195",
+          "label": "grupos atendidos"
+        },
+        {
+          "value": "80%",
+          "label": "citas de 2 o más"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-countdown",
+      "title": "Nottingham Forest ofrece 11 días de premios en su app",
+      "organization": "Nottingham Forest",
+      "country": "Inglaterra",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "14 al 24 de diciembre de 2026",
+      "summary": "Un calendario de Navidad exclusivo de la app abre una puerta diaria con premios y promociones.",
+      "how": "El Nottingham Forest publicó un calendario navideño exclusivo de su app oficial con once puertas, del 14 al 24 de diciembre. Cada puerta se abría a las 9:00 GMT. El club combinó sorteos de camisetas y entradas con ofertas de tienda y descuentos. Algunas de las promociones anunciadas alcanzaban el 30% y el 50% según producto o categoría.\n\nLa mecánica es interesante porque no todos los días buscan la misma acción: un sorteo puede maximizar la participación, una promoción puede buscar venta y un premio exclusivo puede reforzar el uso de la app. No conocemos ventas, participantes ni usuarios retenidos.",
+      "results": "Los descuentos comunicados alcanzaron el 30% y el 50% en determinadas categorías. No se publicaron participación ni ventas.",
+      "url": "https://www.nottinghamforest.co.uk/news/2026/december/14/christmas-countdown-is-now-on/",
+      "image": "https://media-cache.primedia-service.com/media/ewrho5m4/250422-nottingham-forest-fans.jpg?height=630&width=1200",
+      "imageCredit": "Imagen de contexto de la afición (EWN).",
+      "sources": [
+        {
+          "label": "Premios de los 11 días",
+          "url": "https://www.nottinghamforest.co.uk/news/2026/december/24/christmas-countdown---day-11/"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Un calendario diario permite medir hábitos con una granularidad que no ofrece una campaña única. Con una combinación de contenidos, sorteos y ofertas, el club puede comparar qué días atraen usuarios nuevos, cuáles consiguen que regresen y cuáles crean una redención real en tienda. Es importante distinguir participación gratis de conversión comercial y controlar el efecto de fechas y creatividad.",
+      "facts": [
+        {
+          "value": "11",
+          "label": "puertas"
+        },
+        {
+          "value": "9:00 GMT",
+          "label": "apertura diaria"
+        }
+      ]
+    },
+    {
+      "id": "chelsea-december-bridge",
+      "title": "Chelsea lanza un minijuego diario por Navidad",
+      "organization": "Chelsea FC",
+      "country": "Inglaterra",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "1 al 25 de diciembre de 2026",
+      "summary": "December at the Bridge ofrece una actividad nueva cada día en la app y la web oficial.",
+      "how": "December at the Bridge ofrece actividades diarias a través de la app y la web oficial del Chelsea. Se necesita una cuenta Chelsea y la propuesta combina juegos, quizzes o pruebas de habilidad como penaltis. Los aciertos o partidas ganadas generan opciones de participar en sorteos; se anuncian premios diarios de 50 libras y un sorteo general de 250 libras.\n\nLa mecánica añade un elemento de juego al calendario: no consiste únicamente en abrir una puerta y registrarse, sino en resolver una actividad diaria. No se han comunicado datos de jugadores únicos, retorno ni nuevos usuarios.",
+      "results": "Premios anunciados: 50 libras diarias y 250 libras en el sorteo general. No se han publicado métricas de participación.",
+      "url": "https://www.chelseafc.com/en/news/article/still-time-to-win-with-december-at-the-bridge",
+      "image": "https://img.chelseafc.com/image/upload/f_auto%2Cw_1440%2Cc_fill%2Cg_faces%2Cdpr_2.0%2Cq_90/editorial/news/2025/08/15/chelsea-fans-supporters-stamford-bridge-view-2526.jpg",
+      "imageCredit": "Imagen de contexto del Chelsea FC.",
+      "sources": [
+        {
+          "label": "Lanzamiento",
+          "url": "https://www.chelseafc.com/en/news/article/introducing-december-at-the-bridge-daily-prizes-to-be-won"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "La activación combina tres motivaciones: entretenimiento, recompensa y recurrencia. Una dificultad equilibrada permite que usuarios diferentes puedan participar y deja una señal más rica que una visita. Las recompensas pueden aportar continuidad, pero no deberían ser la única razón para jugar. Comparar cohorts por tipo de juego y días consecutivos ayuda a entender qué mecánicas generan hábito.",
+      "facts": [
+        {
+          "value": "50 £",
+          "label": "premio diario anunciado"
+        },
+        {
+          "value": "250 £",
+          "label": "sorteo general"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-door25",
+      "title": "La Bundesliga añade una puerta extra a su calendario de Adviento",
+      "organization": "Bundesliga",
+      "country": "Alemania",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "14 de diciembre de 2026",
+      "summary": "El calendario de su app oficial anuncia un premio extra para el 4 de enero, después de las fiestas.",
+      "how": "La Bundesliga utiliza un calendario de Adviento en la app oficial en el que los aficionados identificados pueden abrir puertas y optar a premios. La iniciativa anuncia una puerta adicional el 4 de enero, después del final habitual de un calendario de Adviento. Es una forma de mantener un motivo para volver a la aplicación tras la pausa navideña.\n\nNo se han publicado resultados de participación ni de retención sobre esta puerta extra. El caso permite explorar una estrategia de reactivación, no demostrar que el efecto ya se produjo.",
+      "results": "No se han publicado métricas de participación ni de retención.",
+      "url": "https://www.bundesliga.com/de/bundesliga/news/adventskalender-2026-gewinnen-preise-trikots-tickets-40113",
+      "image": "https://assets.bundesliga.com/contender/2026/11/BL_AK26_Hero_01_5x4__1_.jpg?crop=0px%2C0px%2C1080px%2C864px&fit=390%2C390",
+      "imageCredit": "Creatividad anunciada por la Bundesliga.",
+      "sources": [
+        {
+          "label": "Anuncio en inglés",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/advent-calender-2026-win-prizes-jerseys-tickets-40124"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Las campañas de Navidad suelen tener un pico de actividad mientras duran los incentivos y perderlo al desaparecer. Una acción anunciada después del cierre crea una segunda cita con el aficionado y permite medir si quienes jugaron vuelven. Es preferible que la actividad de retorno lleve al resto de funcionalidades habituales de la app para que no se convierta en un sorteo aislado.",
+      "facts": [
+        {
+          "value": "4 ene.",
+          "label": "puerta adicional anunciada"
+        }
+      ]
+    },
+    {
+      "id": "barca-digital-membership",
+      "title": "El Barça distribuye el carné de socio 2027 en formato digital",
+      "organization": "FC Barcelona",
+      "country": "España",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-21",
+      "dateLabel": "Disponible desde el 14 de diciembre de 2026",
+      "summary": "El carné de socio se distribuye principalmente a través de la app específica de socios.",
+      "how": "El Barça comunica que el carné de socio 2027 se distribuye principalmente en formato digital mediante su aplicación de socios. Los socios pueden actualizar la app para encontrar el nuevo carné. La distribución física se mantiene como excepción para mayores de 70 años, atendiendo a distintos perfiles de adopción.\n\nLa digitalización del carné puede aumentar el uso de una aplicación de gestión del socio. No hay cifras públicas en el comunicado sobre activación del nuevo carné, adopción o ahorro frente al soporte físico.",
+      "results": "No se han comunicado datos de descarga ni adopción.",
+      "url": "https://www.fcbarcelona.es/es/ficha/4613027/carnet-de-sociosocia-digital-2027",
+      "image": "https://www.fcbarcelona.com/fcbarcelona/photo/2025/12/03/550f4949-06ee-4e9b-a5e3-60e74db60ce6/2511_Socis_Carnet_Mo-duls_Web_16_9_01_Presencial_FMP.jpg",
+      "imageCredit": "Imagen de contexto del carné 2026 (FC Barcelona).",
+      "sources": [],
+      "color": "#00369e",
+      "analysis": "El carné no es solo una credencial: puede ser una razón muy concreta para activar la cuenta digital. La adopción depende de la facilidad de vincular el número de socio, del acceso a la app y de la calidad de la ayuda. Mantener una alternativa para los usuarios que la necesitan reduce fricción; no conviene medir el éxito únicamente por la eliminación del formato físico.",
+      "facts": [
+        {
+          "value": "2027",
+          "label": "temporada del nuevo carné"
+        },
+        {
+          "value": "70+",
+          "label": "excepción de envío físico"
+        }
+      ]
+    },
+    {
+      "id": "leganes-legaplay",
+      "title": "LegaPlay premia los 24 retos de su calendario de Adviento",
+      "organization": "CD Leganés",
+      "country": "España",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-21",
+      "dateLabel": "1 al 24 de diciembre de 2026",
+      "summary": "La app pepinera propone 24 juegos de conocimiento del club con una clasificación acumulada.",
+      "how": "LegaPlay, la plataforma de juegos del CD Leganés, propone un calendario de veinticuatro retos de Navidad. Cada reto tiene una ventana de 24 horas y permite sumar Legas, la unidad de recompensa del entorno gamificado. Acertar todos los juegos otorga 32.000 Legas, según las condiciones publicadas. El calendario incorpora clasificación y premios como una PlayStation 5 y cuatro packs de Domino’s.\n\nLa mecánica añade un objetivo acumulado a las actividades diarias: la elección del premio o la posición en la clasificación depende de la continuidad y del desempeño, no exclusivamente de participar en una puerta al azar. No se publicaron cifras de usuarios o partidas.",
+      "results": "Premios anunciados: una PS5 y cuatro packs de Domino’s. No se han publicado cifras de participantes.",
+      "url": "https://www.cdleganes.com/llega-el-calendario-de-adviento-a-legaplay",
+      "image": "https://fundacion.cdleganes.com/images/app-movil.png",
+      "imageCredit": "Imagen de la plataforma LegaPlay (no específica del calendario).",
+      "sources": [
+        {
+          "label": "Funcionamiento de LegaPlay",
+          "url": "https://www.cdleganes.com/conoce-legaplay"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "El Leganés demuestra una combinación interesante de economía de juego y clasificación. Un usuario que empieza a acumular puntos tiene un objetivo durante todo el calendario. Conviene evitar que perder un día desincentive por completo al recién llegado: se pueden diseñar metas parciales o retos que admitan distintos niveles de dedicación, sin alterar las reglas de puntuación una vez anunciadas.",
+      "facts": [
+        {
+          "value": "24",
+          "label": "retos"
+        },
+        {
+          "value": "32.000",
+          "label": "Legas con pleno"
+        }
+      ]
+    },
+    {
+      "id": "alaves-puntos-extra",
+      "title": "El Alavés recompensa la actividad diaria de sus aficionados",
+      "organization": "Deportivo Alavés y Baskonia",
+      "country": "España",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-14",
+      "dateLabel": "1 de diciembre de 2026 al 10 de enero de 2027",
+      "summary": "Puntos Extra reúne juegos, asistencia al estadio y compras de tienda en un programa de recompensas.",
+      "how": "Puntos Extra del Deportivo Alavés y Baskonia une entretenimiento, asistencia y compra en un programa de recompensas. Los aficionados se registran y suman puntos mediante minijuegos diarios, con puntos extra por ganar. El programa contempla acciones en el estadio mediante QR, incentivos por llegar con antelación y la acumulación de puntos por compras en tienda. Los abonados tienen una ventaja adicional del 10%, conforme al programa analizado.\n\nLos puntos se pueden canjear por regalos, merchandising y experiencias. Conectar comportamientos de distintos canales permite que el aficionado mantenga una relación continua con el club. No se han publicado resultados sobre uso, ventas o asistencia atribuida.",
+      "results": "No se han comunicado públicamente cifras de participación o ventas.",
+      "url": "https://deportivoalaves.com/es/noticias/news-item-111",
+      "image": "https://estaticosgn-cdn.deia.eus/clip/4367c4a5-273d-4537-a59f-7e16fa1ee4fb_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCredit": "Imagen de contexto de la afición (Noticias de Álava).",
+      "sources": [
+        {
+          "label": "Segunda fase del programa",
+          "url": "https://deportivoalaves.com/es/noticias/el-deportivo-alaves-y-kosner-baskonia-invitan-a-su-aficion-a-descubrir-la-cultura-alavesa-con-la-ruta-de-los-museos-2"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Este ejemplo va más allá de gamificar una aplicación: recompensa acciones de relación real. Permite distinguir a quien juega, quien visita el estadio y quien compra, en lugar de confundir todos los comportamientos bajo una métrica de clics. La economía exige seguimiento de los eventos, reglas de fraude, coste de recompensas y tratamiento de devoluciones antes de sumar canales comerciales.",
+      "facts": [
+        {
+          "value": "+10%",
+          "label": "ventaja anunciada para abonados"
+        }
+      ]
+    },
+    {
+      "id": "eintracht-advent",
+      "title": "El Eintracht duplica las opciones de premio a sus socios",
+      "organization": "Eintracht Frankfurt",
+      "country": "Alemania",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-14",
+      "dateLabel": "Diciembre de 2026",
+      "summary": "El calendario de Adviento ofrece sorteos diarios en la web y la app mainaqila.",
+      "how": "El calendario de Adviento del Eintracht Frankfurt funciona en la web y la app mainaqila. Para participar, el aficionado inicia sesión y confirma sus datos. Los socios que tienen el carné vinculado a su cuenta obtienen el doble de opciones de ganar. El club utiliza la cuenta como punto de identificación de la participación, en lugar de un formulario independiente por cada sorteo.\n\nLa ventaja a socios permite que una actividad de entretenimiento incentive la vinculación entre cuenta digital y relación contractual. No se han facilitado cifras de nuevas cuentas ni socios vinculados.",
+      "results": "No hay cifras publicadas de altas, participación ni vinculaciones de socios.",
+      "url": "https://fans.eintracht.de/news/der-weihnacht-frankfurt-adventskalender-2026-eintracht-180706/",
+      "image": "https://media.eintracht.de/image/upload/ar_3:2,c_fill,dpr_1.0,f_auto,g_xy_center,q_60,w_auto,x_w_mul_0.5,y_h_mul_0.49/v1795600969/eintracht-frankfurt-weihnachten-gewinnspiel-adventskalender-screens-d0b3",
+      "imageCredit": "Imagen oficial del calendario del Eintracht.",
+      "sources": [
+        {
+          "label": "Calendario",
+          "url": "https://aktionen.eintracht.de/adventskalender/"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "Puede ser más atractivo para un abonado vincular su cuenta si percibe una ventaja inmediata que si se le pide hacerlo únicamente para mejorar las bases de datos del club. Se trata de convertir una necesidad del CRM en una utilidad visible. La vinculación exige un mecanismo seguro que compruebe la relación con el abono sin crear cuentas duplicadas ni mostrar información de terceros.",
+      "facts": [
+        {
+          "value": "2×",
+          "label": "opciones para socios vinculados"
+        }
+      ]
+    },
+    {
+      "id": "tigres-advent",
+      "title": "El calendario de Adviento de Socio Tigre",
+      "organization": "Tigres UANL",
+      "country": "México",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-14",
+      "dateLabel": "8 al 25 de diciembre de 2026",
+      "summary": "Tigres ofrece a usuarios registrados la posibilidad de ganar experiencias con jugadores y productos del club.",
+      "how": "Tigres UANL ofrece un calendario del 8 al 25 de diciembre dentro de Socio Tigre. Las acciones diarias dan acceso a premios como experiencias con futbolistas, visitas y productos del club. Para participar es obligatorio estar registrado en Socio Tigre y utilizar el mismo correo electrónico de la cuenta.\n\nDe esta forma la campaña conduce a un entorno propio con una identidad común. El correo funciona como dato de coincidencia para determinar si el participante forma parte de Socio Tigre. El club no ha divulgado altas, participación ni retención obtenidas.",
+      "results": "No se publicaron métricas de registros o participación.",
+      "url": "https://www.tigres.com.mx/es/noticias/llego-el-calendario-de-adviento-de-socio-tigre/",
+      "image": "https://cdn.tigresfans.com/wp-content/uploads/2026/12/08142855/Tig_Tigremania_Calendario-de-adviento_imagenes_Redes_5-4px.png",
+      "imageCredit": "Creatividad oficial de Tigres UANL.",
+      "sources": [],
+      "color": "#00369e",
+      "analysis": "Un registro motivado por una experiencia especial puede ser una puerta de entrada al ecosistema digital. Sin embargo, la calidad de la captación depende de si se verifica la cuenta y de lo que sucede después del sorteo. Si el primer contacto solo sirve para entrar en un premio, habrá que comprobar si el usuario continúa interesado en juegos o contenidos habituales.",
+      "facts": [
+        {
+          "value": "8–25 dic.",
+          "label": "periodo del calendario"
+        }
+      ]
+    },
+    {
+      "id": "chattanooga-vivenu",
+      "title": "Chattanooga FC cambia su sistema de venta de entradas a vivenu",
+      "organization": "Chattanooga FC",
+      "country": "Estados Unidos",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-14",
+      "dateLabel": "11 de diciembre de 2026",
+      "summary": "El club anuncia un acuerdo plurianual de ticketing con vivenu desde 2027.",
+      "how": "Chattanooga FC anunció la elección de vivenu como plataforma de ticketing a partir de 2027. El acuerdo plurianual busca una experiencia de compra móvil y una relación directa con el aficionado, incluida la capacidad de utilizar datos y personalizar comunicaciones. La nueva solución se anuncia antes de su puesta en marcha.\n\nEl caso se centra en la infraestructura y no en un sorteo o campaña concreta. No se conocen todavía cifras de conversión, abandono, identificación de compradores ni desempeño de la nueva plataforma.",
+      "results": "El acuerdo entra en vigor en 2027. No hay resultados de uso o conversión publicados.",
+      "url": "https://www.chattanoogafc.com/news/chattanooga-fc-selects-vivenu-as-ticketing-platform-partner",
+      "image": "https://images.mlssoccer.com/image/private/t_editorial_landscape_8_desktop_mobile/f_png/mnp/vqkxdyotth2czfvwk9zm.png",
+      "imageCredit": "Imagen oficial del anuncio Chattanooga FC y vivenu.",
+      "sources": [],
+      "color": "#00369e",
+      "analysis": "La integración de ticketing con CRM permite pasar de campañas basadas en interés declarado a comunicaciones que sepan cuándo existe una compra real. No obstante, la propiedad de los datos, el consentimiento, la transferencia de entradas y la disponibilidad de eventos son tan relevantes como la experiencia de compra. Antes de cambiar el recorrido conviene saber qué sistemas mantienen cada dato.",
+      "facts": [
+        {
+          "value": "2027",
+          "label": "inicio anunciado del ticketing"
+        }
+      ]
+    },
+    {
+      "id": "sevilla-arbol-sorpresas",
+      "title": "El Sevilla abre una sorpresa diaria en su web",
+      "organization": "Sevilla FC",
+      "country": "España",
+      "category": "Patrocinios y comunidad",
+      "reportDate": "2026-12-14",
+      "dateLabel": "1 al 24 de diciembre de 2026",
+      "summary": "El Árbol de las Sorpresas reúne 24 regalos y promociones de Navidad en la web oficial.",
+      "how": "El Árbol de las Sorpresas del Sevilla FC funciona como calendario de Adviento en su web oficial: cada día se desbloquea una bola del árbol que contiene una actividad, un regalo o promoción. Se dirige a usuarios registrados y combina sorteos, productos y experiencias junto con la participación de patrocinadores.\n\nEl formato permite distribuir distintas activaciones a lo largo de 24 fechas sin crear una campaña de navegación completamente nueva para cada acción. No se han publicado resultados de participación o ventas derivados del calendario.",
+      "results": "No se publicaron métricas de participación o de conversión.",
+      "url": "https://prod.sevillafc.es/actualidad/noticias/arbol-de-las-sorpresas-calendario-adviento-2026",
+      "image": "https://mediaverse.sevillafc.hiway.media/image/680f85fb/poster_0_0.jpg",
+      "imageCredit": "Imagen de contexto de la afición del Sevilla FC.",
+      "sources": [
+        {
+          "label": "Ejemplo de acción del 2 de diciembre",
+          "url": "https://sevillafc.es/sorpresa-2-diciembre"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "La principal oportunidad es utilizar una campaña propia como activo comercial para patrocinadores sin sacrificar la experiencia del aficionado. El calendario puede agrupar acciones con objetivos distintos, siempre con un flujo comprensible y un criterio de medición homogéneo. El valor para un patrocinador debe medirse con participaciones válidas o redenciones, no solo con impresiones de la puerta.",
+      "facts": [
+        {
+          "value": "24",
+          "label": "activaciones previstas"
+        }
+      ]
+    },
+    {
+      "id": "ecal-livelike",
+      "title": "ECAL integra retos y recompensas en el calendario del aficionado",
+      "organization": "ECAL y LiveLike",
+      "country": "Internacional",
+      "category": "Personalización",
+      "reportDate": "2026-12-14",
+      "dateLabel": "10 de diciembre de 2026",
+      "summary": "Los dos proveedores anuncian una alianza para vincular calendario personal, perfil del aficionado e interacciones.",
+      "how": "ECAL y LiveLike anuncian una colaboración para integrar las interacciones con aficionados en el calendario personal. La suscripción al calendario permite que un partido llegue a la agenda del usuario; la alianza busca conectar esa intención con retos, avisos y recompensas antes, durante y después del evento.\n\nLa lógica evita que el calendario sea únicamente una lista de horarios. Una entrada con enlaces relevantes puede conducir a una predicción, una votación o al contenido de resultados. La alianza anuncia primeras implantaciones, sin cifras públicas de rendimiento.",
+      "results": "Se anuncian primeras implantaciones, sin métricas públicas de la alianza.",
+      "url": "https://ecal.com/ecal-livelike-partnership-fan-engagement/",
+      "image": "https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/9704c6cc-c834-4e1a-b564-3ca4086a2ff0.jpeg?auto=format&q=50",
+      "imageCredit": "Ejemplo de uso de ECAL en fútbol (GetApp).",
+      "sources": [
+        {
+          "label": "Comunicado de LiveLike",
+          "url": "https://www.livelike.com/blog/ecal-and-livelike-partner-to-bridge-intent-and-interaction-in-next-gen-fan-engagement"
+        }
+      ],
+      "color": "#00369e",
+      "analysis": "La ventaja de la agenda es el contexto temporal. El usuario ya sabe cuándo tiene lugar el partido y puede recibir un contenido cuando resulta relevante, frente a una comunicación genérica desvinculada del calendario. La implantación debe respetar las preferencias de notificación y evitar duplicar avisos del calendario y de la app."
+    },
+    {
+      "id": "fanbase-embed",
+      "title": "Fanbase permite vender entradas desde la web del club",
+      "organization": "Fanbase",
+      "country": "Internacional",
+      "category": "Captación de datos",
+      "reportDate": "2026-12-14",
+      "dateLabel": "11 de diciembre de 2026",
+      "summary": "Fanbase Embed permite incorporar la venta de entradas y membresías en el sitio habitual del club.",
+      "how": "Fanbase presenta Embed como forma de incorporar su recorrido de ticketing y membresías dentro de la web del club. Permite que un visitante descubra y contrate una entrada o una membresía en el sitio habitual, reduciendo la necesidad de abandonar la experiencia para continuar en otro entorno.\n\nEl interés del anuncio está en la integración de compra y contenidos, además del dato que se genera en el proceso. No se han publicado cifras relativas a la mejora de la conversión ni un experimento que compare el recorrido embebido con el anterior.",
+      "results": "No se publicaron cifras de conversión del nuevo producto.",
+      "url": "https://fanbaseclub.com/theclubhouse/introducing-fanbase-embed",
+      "image": "https://cdn.prod.website-files.com/6ad0d20ce1b7a51605092fe6/6b1be50aa40e2bbf5393455a_embedlatest.png",
+      "imageCredit": "Imagen del artículo de Fanbase.",
+      "sources": [],
+      "color": "#00369e",
+      "analysis": "Cuando los recorridos saltan de un dominio a otro, pueden aparecer pérdidas de contexto, de medición y de confianza. Una integración visual no garantiza por sí sola una mejora: el coste, la disponibilidad, la seguridad, el SSO y la velocidad pueden pesar más. Conviene comparar etapas del funnel del mismo producto y periodo."
+    },
+    {
+      "id": "laliga-fantasy-fc27",
+      "title": "LALIGA Fantasy incorpora las cartas de EA SPORTS FC 27",
+      "organization": "LALIGA",
+      "country": "España",
+      "category": "Gamificación y fidelización",
+      "reportDate": "2026-12-14",
+      "dateLabel": "10 de diciembre de 2026",
+      "summary": "Fantasy añade las cartas oficiales del videojuego a su experiencia de gestión de equipos.",
+      "how": "LALIGA Fantasy incorpora a su experiencia de gestión de equipos las cartas oficiales de EA SPORTS FC 27. Los futbolistas se representan mediante cartas de bronce, plata y oro; las cartas se integran en alineaciones, mercado y consultas de puntos. Se utilizan elementos reconocibles del universo deportivo y del videojuego para organizar la experiencia.\n\nEl interés es la presentación coleccionable de un objeto digital que representa a un futbolista. El comunicado no ofrece métricas de adopción, incremento de sesiones ni mejora comercial.",
+      "results": "No se han anunciado cifras de adopción o incremento de uso.",
+      "url": "https://www.laliga.com/es-US/noticias/los-items-oficiales-de-ea-sports-fc-27-llegan-a-laliga-fantasy",
+      "image": "https://assets.laliga.com/assets/2026/12/04/large/1348ecbde88c4038810447c8f814d3db.jpeg",
+      "imageCredit": "Imagen oficial publicada por LALIGA.",
+      "sources": [],
+      "color": "#00369e",
+      "analysis": "El componente coleccionable puede aportar más significado a una interacción que una lista plana de estadísticas. En un entorno propio, se pueden diseñar fichas y logros originales sin copiar cartas, marcas ni elementos protegidos de terceros. La clave es que el diseño ayude a entender los progresos y no dependa únicamente de una estética premium.",
+      "facts": [
+        {
+          "value": "3",
+          "label": "niveles de cartas anunciados"
+        }
+      ]
+    }
+  ]
+}
