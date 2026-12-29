@@ -77,24 +77,6 @@
         "Comunicar confirmación, vencimiento de reserva y reasignación."
       ],
       "kpi": "Conversión por segmento, tiempo hasta el pago, porcentaje de reservas vencidas y entradas reasignadas.",
-      "concept": {
-        "title": "Tu acceso a entradas",
-        "type": "Ticketing",
-        "items": [
-          {
-            "label": "Tu grupo (ejemplo)",
-            "value": "Socio con prioridad"
-          },
-          {
-            "label": "Estado",
-            "value": "Compra disponible"
-          },
-          {
-            "label": "Reserva",
-            "value": "Finaliza en 24 h (ejemplo)"
-          }
-        ]
-      },
       "color": "#003cab"
     },
     {
@@ -141,24 +123,6 @@
         "Compartir las conclusiones y las acciones acordadas."
       ],
       "kpi": "Participación recurrente, representatividad por perfil, porcentaje de consultas cerradas con respuesta y evolución de satisfacción.",
-      "concept": {
-        "title": "Tu opinión cuenta",
-        "type": "Encuestas",
-        "items": [
-          {
-            "label": "Consulta abierta",
-            "value": "Experiencia de partido"
-          },
-          {
-            "label": "Duración",
-            "value": "2 minutos (ejemplo)"
-          },
-          {
-            "label": "Última consulta",
-            "value": "Ver conclusiones"
-          }
-        ]
-      },
       "color": "#002f68"
     },
     {
@@ -188,9 +152,15 @@
         }
       ],
       "url": "https://www.ccfc.co.uk/news/2026/december/22/kick-it-for-a-ticket-is-back--your-chance-to-score-at-half-time",
-      "image": "",
-      "imageCredit": "",
-      "gallery": [],
+      "image": "https://images.gc.coventrycityfcservices.co.uk/fit-in/1600x1600/7a9e7260-fe27-11f1-8da0-03688158b1a1.webp",
+      "imageCredit": "Fotografía de la publicación oficial de Kick it for a Ticket, Coventry City FC",
+      "gallery": [
+        {
+          "url": "https://images.gc.coventrycityfcservices.co.uk/fit-in/1600x1600/7a9e7260-fe27-11f1-8da0-03688158b1a1.webp",
+          "caption": "Imagen original del anuncio del reto de puntería",
+          "source": "https://www.ccfc.co.uk/news/2026/december/22/kick-it-for-a-ticket-is-back--your-chance-to-score-at-half-time"
+        }
+      ],
       "sources": [],
       "idea": "Crear una convocatoria recurrente de retos de habilidad en el descanso y ofrecer inscripción previa gratuita mediante un perfil identificado.",
       "steps": [
@@ -199,24 +169,6 @@
         "Registrar la participación y la utilización del premio con autorización adecuada."
       ],
       "kpi": "Tasa de inscripción, confirmaciones, recurrencia, premios utilizados y satisfacción del participante.",
-      "concept": {
-        "title": "Reto del descanso",
-        "type": "Gamificación",
-        "items": [
-          {
-            "label": "Inscripción",
-            "value": "Abierta a abonados (ejemplo)"
-          },
-          {
-            "label": "Premio",
-            "value": "Experiencia de club"
-          },
-          {
-            "label": "Estado",
-            "value": "Participación confirmada (ejemplo)"
-          }
-        ]
-      },
       "color": "#3988b9"
     },
     {
@@ -246,9 +198,20 @@
         }
       ],
       "url": "https://nufctrust.co.uk/news/nust-annual-survey-2026/",
-      "image": "",
-      "imageCredit": "",
-      "gallery": [],
+      "image": "https://www.canva.com/design/DAHLgkl0r5k/4wSkCGlSpCrg8NQb_uP-8g/screen",
+      "imageCredit": "Portada del informe original NUST Annual Survey 2026",
+      "gallery": [
+        {
+          "url": "https://www.canva.com/design/DAHLgkl0r5k/4wSkCGlSpCrg8NQb_uP-8g/screen",
+          "caption": "Portada del informe anual de la asociación de aficionados",
+          "source": "https://www.canva.com/design/DAHLgkl0r5k/4wSkCGlSpCrg8NQb_uP-8g/view"
+        },
+        {
+          "url": "https://www.canva.com/design/DAHOoz6eFrA/EWHftV88kdfdrLzey9YvYA/screen",
+          "caption": "Resumen ejecutivo original con los resultados de la encuesta",
+          "source": "https://www.canva.com/design/DAHOoz6eFrA/EWHftV88kdfdrLzey9YvYA/view"
+        }
+      ],
       "sources": [
         {
           "label": "Informe completo de NUST",
@@ -266,24 +229,6 @@
         "Asignar responsables a las conclusiones y comunicar avances."
       ],
       "kpi": "Tasa de respuesta, participación por segmento, variación interanual de satisfacción y seguimiento de acciones acordadas.",
-      "concept": {
-        "title": "Barómetro de la afición",
-        "type": "Encuestas",
-        "items": [
-          {
-            "label": "Experiencia de partido",
-            "value": "Encuesta breve"
-          },
-          {
-            "label": "Prioridad",
-            "value": "Elige un aspecto a mejorar"
-          },
-          {
-            "label": "Resultados",
-            "value": "Consultar evolución (ejemplo)"
-          }
-        ]
-      },
       "color": "#333f4d"
     },
     {
@@ -338,24 +283,6 @@
         }
       ],
       "idea": "Un sistema sencillo que diferencia puntos canjeables del progreso de temporada.",
-      "concept": {
-        "title": "Mi cuenta azulona",
-        "type": "Fidelización",
-        "items": [
-          {
-            "label": "Mis puntos",
-            "value": "1.250 puntos (ejemplo)"
-          },
-          {
-            "label": "Retos de esta semana",
-            "value": "Participar en un quiz"
-          },
-          {
-            "label": "Canjear puntos",
-            "value": "Experiencia de partido"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -412,24 +339,6 @@
         }
       ],
       "idea": "Comparar la conversión de dos grupos equivalentes para medir las compras que realmente genera el recordatorio.",
-      "concept": {
-        "title": "Recordatorio de entradas",
-        "type": "SMS",
-        "items": [
-          {
-            "label": "Grupo A",
-            "value": "Email"
-          },
-          {
-            "label": "Grupo B",
-            "value": "Email y SMS"
-          },
-          {
-            "label": "Medición",
-            "value": "Compras adicionales"
-          }
-        ]
-      },
       "kpi": "Medir compras e ingresos incrementales, coste por venta adicional y margen neto, no solo ingresos atribuidos."
     },
     {
@@ -457,24 +366,6 @@
         }
       ],
       "idea": "Una entrada digital vinculada al perfil que facilita el acceso y deja clara la información de compra.",
-      "concept": {
-        "title": "Mi entrada digital",
-        "type": "Ticketing",
-        "items": [
-          {
-            "label": "Tu próximo partido",
-            "value": "Entrada disponible"
-          },
-          {
-            "label": "Acceso",
-            "value": "Puerta y asiento"
-          },
-          {
-            "label": "Mi cuenta",
-            "value": "Historial de entradas"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -513,24 +404,6 @@
         }
       ],
       "idea": "Dar visibilidad a comercios de la ciudad y generar participación mediante nominaciones voluntarias.",
-      "concept": {
-        "title": "Comercio del barrio",
-        "type": "Comunidad",
-        "items": [
-          {
-            "label": "Nomina un comercio",
-            "value": "Formulario"
-          },
-          {
-            "label": "Historias locales",
-            "value": "Descubre las propuestas"
-          },
-          {
-            "label": "Votación",
-            "value": "Elige tu favorito"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -545,10 +418,15 @@
       "how": "El Barcelona propone una votación recurrente en su app en la que los aficionados eligen entre cuatro momentos deportivos del mes. El club publica posteriormente cuál ha sido el favorito, cerrando un ciclo de participación y contenido editorial. En diciembre, la victoria contra el Manchester City resultó elegida según el comunicado del club.\n\nEs una mecánica sencilla: el club ya dispone de los momentos, los contenidos que los ilustran y un canal propio para recoger el voto. El resultado proporciona una nueva noticia o contenido breve que puede recuperar a quien participó, aunque el club no publica el número de votos.",
       "results": "El club confirma el momento ganador de diciembre, pero no publica el número de votos.",
       "color": "#6c407d",
-      "image": "",
-      "imageCredit": "",
+      "image": "https://img.asmedia.epimg.net/resizer/v2/WSA5TGKTNBDMHPCZEGCIZB6GRY.JPG?auth=724eed38065cef24879e16308727faa408d4ff8146dab8123e96a8ac6fb01038&width=1472&height=828&focal=770%2C520",
+      "imageCredit": "Fotografía publicada por AS de la celebración del gol de Raphinha en el partido elegido; no es una captura de la votación",
       "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4627583/la-victoria-contra-el-manchester-city-mejor-momento-de-diciembre",
-      "sources": [],
+      "sources": [
+        {
+          "label": "Galería del partido seleccionado (AS)",
+          "url": "https://as.com/futbol/fotorrelato/barcelona-m-city-la-victoria-azulgrana-en-imagenes-f202612-f/"
+        }
+      ],
       "analysis": "La oportunidad es convertir el voto en un hábito, no limitarlo a un premio puntual. Los resultados permiten conocer qué tipos de contenido despiertan mayor interés (jugadas, goles, paradas o historias de jugadores) y ajustar recomendaciones dentro del canal propio. La elección por sí sola no acredita una preferencia estable; conviene acumular interacciones con contexto y respetar los intereses explícitos.",
       "facts": [
         {
@@ -556,26 +434,14 @@
           "label": "momentos candidatos"
         }
       ],
-      "gallery": [],
+      "gallery": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/WSA5TGKTNBDMHPCZEGCIZB6GRY.JPG?auth=724eed38065cef24879e16308727faa408d4ff8146dab8123e96a8ac6fb01038&width=1472&height=828&focal=770%2C520",
+          "caption": "Celebración del 2-1 ante el Manchester City, partido elegido por los aficionados",
+          "source": "https://as.com/futbol/fotorrelato/barcelona-m-city-la-victoria-azulgrana-en-imagenes-f202612-f/"
+        }
+      ],
       "idea": "Presentar una selección de jugadas y pedir al aficionado que elija su preferida.",
-      "concept": {
-        "title": "El momento del mes",
-        "type": "Votación",
-        "items": [
-          {
-            "label": "Opción 1",
-            "value": "Gol"
-          },
-          {
-            "label": "Opción 2",
-            "value": "Parada"
-          },
-          {
-            "label": "Opción 3",
-            "value": "Asistencia"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -608,24 +474,6 @@
         }
       ],
       "idea": "Centralizar preferencias, servicios y datos de contacto en un único perfil accesible.",
-      "concept": {
-        "title": "Mi perfil",
-        "type": "Perfil",
-        "items": [
-          {
-            "label": "Mis datos",
-            "value": "Editar contacto"
-          },
-          {
-            "label": "Mis intereses",
-            "value": "Elegir preferencias"
-          },
-          {
-            "label": "Mis servicios",
-            "value": "Consultar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -664,24 +512,6 @@
         }
       ],
       "idea": "Diseñar comunicaciones distintas según la relación del aficionado con el club y medir su respuesta.",
-      "concept": {
-        "title": "Comunicaciones relevantes",
-        "type": "CRM",
-        "items": [
-          {
-            "label": "Abonados",
-            "value": "Información de partido"
-          },
-          {
-            "label": "Compradores",
-            "value": "Próxima oportunidad"
-          },
-          {
-            "label": "Nuevos registros",
-            "value": "Bienvenida"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -728,24 +558,6 @@
         }
       ],
       "idea": "Mostrar un mapa de sectores y la disponibilidad antes de confirmar una localidad.",
-      "concept": {
-        "title": "Elige tu asiento",
-        "type": "Ticketing",
-        "items": [
-          {
-            "label": "Sector central",
-            "value": "Disponible"
-          },
-          {
-            "label": "Sector lateral",
-            "value": "Disponible"
-          },
-          {
-            "label": "Mi selección",
-            "value": "Confirmar localidad"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -760,8 +572,8 @@
       "how": "El Nottingham Forest publicó un calendario navideño exclusivo de su app oficial con once puertas, del 14 al 24 de diciembre. Cada puerta se abría a las 9:00 GMT. El club combinó sorteos de camisetas y entradas con ofertas de tienda y descuentos. Algunas de las promociones anunciadas alcanzaban el 30% y el 50% según producto o categoría.\n\nLa mecánica es interesante porque no todos los días buscan la misma acción: un sorteo puede maximizar la participación, una promoción puede buscar venta y un premio exclusivo puede reforzar el uso de la app. No conocemos ventas, participantes ni usuarios retenidos.",
       "results": "Los descuentos comunicados alcanzaron el 30% y el 50% en determinadas categorías. No se publicaron participación ni ventas.",
       "url": "https://www.nottinghamforest.co.uk/news/2026/december/14/christmas-countdown-is-now-on/",
-      "image": "",
-      "imageCredit": "",
+      "image": "https://images.gc.nffcservices.co.uk/fit-in/1440x1440/6b4265f0-f56d-11f1-84d6-6df4265b0aa2.jpg",
+      "imageCredit": "Creatividad original del Christmas Countdown en la app del Nottingham Forest",
       "sources": [
         {
           "label": "Premios de los 11 días",
@@ -784,26 +596,19 @@
           "label": "apertura diaria"
         }
       ],
-      "gallery": [],
+      "gallery": [
+        {
+          "url": "https://images.gc.nffcservices.co.uk/fit-in/1440x1440/6b4265f0-f56d-11f1-84d6-6df4265b0aa2.jpg",
+          "caption": "Pieza de la campaña exclusiva de la app",
+          "source": "https://www.nottinghamforest.co.uk/news/2026/december/14/christmas-countdown-is-now-on/"
+        },
+        {
+          "url": "https://images.gc.nffcservices.co.uk/fit-in/1600x1600/02bad400-f477-11f1-8b84-41ae0392abfc.webp",
+          "caption": "Imagen de portada del anuncio oficial",
+          "source": "https://www.nottinghamforest.co.uk/news/2026/december/14/christmas-countdown-is-now-on/"
+        }
+      ],
       "idea": "Un calendario de recompensas con una puerta diaria y fechas de participación claras.",
-      "concept": {
-        "title": "Premios de diciembre",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Hoy",
-            "value": "Abre tu premio"
-          },
-          {
-            "label": "Mañana",
-            "value": "Nuevo reto"
-          },
-          {
-            "label": "Mi participación",
-            "value": "Consultar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -846,24 +651,6 @@
         }
       ],
       "idea": "Un minijuego corto por día que invite a regresar y permita medir la repetición.",
-      "concept": {
-        "title": "Reto diario",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Pregunta de hoy",
-            "value": "3 opciones"
-          },
-          {
-            "label": "Mi racha",
-            "value": "4 días (ejemplo)"
-          },
-          {
-            "label": "Próximo reto",
-            "value": "Mañana"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -902,24 +689,6 @@
         }
       ],
       "idea": "Una última oportunidad especial que anime al participante a volver tras el calendario principal.",
-      "concept": {
-        "title": "La última puerta",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "24 diciembre",
-            "value": "Completado"
-          },
-          {
-            "label": "25 diciembre",
-            "value": "Nueva sorpresa"
-          },
-          {
-            "label": "Mi participación",
-            "value": "Consultar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -934,9 +703,14 @@
       "how": "El Barça comunica que el carné de socio 2027 se distribuye principalmente en formato digital mediante su aplicación de socios. Los socios pueden actualizar la app para encontrar el nuevo carné. La distribución física se mantiene como excepción para mayores de 70 años, atendiendo a distintos perfiles de adopción.\n\nLa digitalización del carné puede aumentar el uso de una aplicación de gestión del socio. No hay cifras públicas en el comunicado sobre activación del nuevo carné, adopción o ahorro frente al soporte físico.",
       "results": "No se han comunicado datos de descarga ni adopción.",
       "url": "https://www.fcbarcelona.es/es/noticias/4613027/carnet-de-sociosocia-digital-2027",
-      "image": "",
-      "imageCredit": "",
-      "sources": [],
+      "image": "https://play-lh.googleusercontent.com/yvyGZ6se-o52a7um-52CoSfFMhchGEh8eDGWiEU3ql6Zf75fqwXPlRJWYntcU8RnkewYESCsuEG-7BPnMAxKLw=w1052-h592",
+      "imageCredit": "Captura oficial de FC Barcelona Socios en Google Play; referencia de la función de carné digital, no del diseño 2027",
+      "sources": [
+        {
+          "label": "App FC Barcelona Socios (ficha y capturas oficiales)",
+          "url": "https://play.google.com/store/apps/details?gl=es&hl=es&id=com.slashmobility.fcbsocis"
+        }
+      ],
       "color": "#00369e",
       "analysis": "El carné no es solo una credencial: puede ser una razón muy concreta para activar la cuenta digital. La adopción depende de la facilidad de vincular el número de socio, del acceso a la app y de la calidad de la ayuda. Mantener una alternativa para los usuarios que la necesitan reduce fricción; no conviene medir el éxito únicamente por la eliminación del formato físico.",
       "facts": [
@@ -949,26 +723,24 @@
           "label": "excepción de envío físico"
         }
       ],
-      "gallery": [],
+      "gallery": [
+        {
+          "url": "https://play-lh.googleusercontent.com/yvyGZ6se-o52a7um-52CoSfFMhchGEh8eDGWiEU3ql6Zf75fqwXPlRJWYntcU8RnkewYESCsuEG-7BPnMAxKLw=w1052-h592",
+          "caption": "Pantalla oficial del carné digital en la app de socios",
+          "source": "https://play.google.com/store/apps/details?gl=es&hl=es&id=com.slashmobility.fcbsocis"
+        },
+        {
+          "url": "https://play-lh.googleusercontent.com/O3keNZ55qHDZ_bTjglR3Cpvvb2h40Bq-ZnROWVApu3GCoEsnWBLapVsTKoGd6QBh2ZYq9UQg4PIXYm5T5xQS3Q=w1052-h592",
+          "caption": "Pantalla de inicio de la app oficial de socios",
+          "source": "https://play.google.com/store/apps/details?gl=es&hl=es&id=com.slashmobility.fcbsocis"
+        },
+        {
+          "url": "https://play-lh.googleusercontent.com/H9HBW6jW_GldRVl2H0glc6NTl-zdqdyiuzegPf7NmwzY3LXMq-9-bG8AFmESfY3GTmqT-t6tIVdc8Z0QmvKgrg=w1052-h592",
+          "caption": "Gestión de perfiles y carnés de familiares",
+          "source": "https://play.google.com/store/apps/details?gl=es&hl=es&id=com.slashmobility.fcbsocis"
+        }
+      ],
       "idea": "Una ficha móvil con información de socio y acceso a sus servicios asociados.",
-      "concept": {
-        "title": "Carné digital",
-        "type": "Socios",
-        "items": [
-          {
-            "label": "Mi carné",
-            "value": "Socio de ejemplo"
-          },
-          {
-            "label": "Estado",
-            "value": "Temporada vigente"
-          },
-          {
-            "label": "Servicios",
-            "value": "Acceder"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1011,24 +783,6 @@
         }
       ],
       "idea": "Combinar retos de dificultad breve con premios y participación continuada.",
-      "concept": {
-        "title": "24 días de retos",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Día 1",
-            "value": "Completado"
-          },
-          {
-            "label": "Día 2",
-            "value": "Reto disponible"
-          },
-          {
-            "label": "Día 3",
-            "value": "Próximamente"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1077,24 +831,6 @@
         }
       ],
       "idea": "Combinar acciones digitales y presenciales con puntos acumulables y un catálogo de recompensas.",
-      "concept": {
-        "title": "Puntos azulones",
-        "type": "Fidelización",
-        "items": [
-          {
-            "label": "Mi saldo",
-            "value": "1.000 puntos (ejemplo)"
-          },
-          {
-            "label": "Reto diario",
-            "value": "Juega y suma"
-          },
-          {
-            "label": "Experiencias",
-            "value": "Canjear puntos"
-          }
-        ]
-      },
       "kpi": "Medir registros, usuarios activos recurrentes, acciones completadas, canjes y coste por participante."
     },
     {
@@ -1138,24 +874,6 @@
         }
       ],
       "idea": "Mantener una promoción abierta y añadir una ventaja adicional claramente reservada a socios.",
-      "concept": {
-        "title": "Ventajas para socios",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Reto abierto",
-            "value": "Participar"
-          },
-          {
-            "label": "Premio de socios",
-            "value": "Acceso adicional"
-          },
-          {
-            "label": "Mis opciones",
-            "value": "Consultar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1189,24 +907,6 @@
         }
       ],
       "idea": "Usar una dinámica de participación diaria para que el aficionado vuelva a su área personal.",
-      "concept": {
-        "title": "Calendario de recompensas",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Hoy",
-            "value": "Reto disponible"
-          },
-          {
-            "label": "Mi racha",
-            "value": "3 días (ejemplo)"
-          },
-          {
-            "label": "Próximo día",
-            "value": "Por descubrir"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1240,24 +940,6 @@
         }
       ],
       "idea": "Reducir los pasos de compra y mantener la información de la entrada accesible desde la cuenta.",
-      "concept": {
-        "title": "Compra desde el móvil",
-        "type": "Ticketing",
-        "items": [
-          {
-            "label": "Partido",
-            "value": "Seleccionar"
-          },
-          {
-            "label": "Localidad",
-            "value": "Elegir"
-          },
-          {
-            "label": "Entrada",
-            "value": "Confirmar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1296,24 +978,6 @@
         }
       ],
       "idea": "Ofrecer una sorpresa diaria con un recorrido simple desde la web hacia la participación.",
-      "concept": {
-        "title": "Árbol de sorpresas",
-        "type": "Retos",
-        "items": [
-          {
-            "label": "Regalo de hoy",
-            "value": "Abrir"
-          },
-          {
-            "label": "Mis participaciones",
-            "value": "Historial"
-          },
-          {
-            "label": "Siguiente regalo",
-            "value": "Mañana"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1346,24 +1010,6 @@
         }
       ],
       "idea": "Añadir recordatorios y acciones de participación junto a los eventos del calendario.",
-      "concept": {
-        "title": "Mi calendario de partidos",
-        "type": "Calendario",
-        "items": [
-          {
-            "label": "Próximo partido",
-            "value": "Añadir recordatorio"
-          },
-          {
-            "label": "Antes del partido",
-            "value": "Participar en reto"
-          },
-          {
-            "label": "Después del partido",
-            "value": "Valora la experiencia"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1391,24 +1037,6 @@
         }
       ],
       "idea": "Permitir al aficionado elegir el partido y comprar sin romper la experiencia de navegación.",
-      "concept": {
-        "title": "Entradas en la web",
-        "type": "Ticketing",
-        "items": [
-          {
-            "label": "Selecciona partido",
-            "value": "Ver disponibilidad"
-          },
-          {
-            "label": "Localidades",
-            "value": "Elegir asiento"
-          },
-          {
-            "label": "Compra",
-            "value": "Continuar"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     },
     {
@@ -1442,24 +1070,6 @@
         }
       ],
       "idea": "Introducir ilustraciones coleccionables propias asociadas a retos, sin prometer activos reales.",
-      "concept": {
-        "title": "Colección de jugadores",
-        "type": "Coleccionables",
-        "items": [
-          {
-            "label": "Mi colección",
-            "value": "3 de 12 (ejemplo)"
-          },
-          {
-            "label": "Reto semanal",
-            "value": "Completar"
-          },
-          {
-            "label": "Nueva carta",
-            "value": "Por descubrir"
-          }
-        ]
-      },
       "kpi": "Medir la participación, la conversión o la repetición frente a un punto de partida comparable."
     }
   ],
