@@ -274,9 +274,9 @@
       "how": "El Barcelona propone una votación recurrente en su app en la que los aficionados eligen entre cuatro momentos deportivos del mes. El club publica posteriormente cuál ha sido el favorito, cerrando un ciclo de participación y contenido editorial. En diciembre, la victoria contra el Manchester City resultó elegida según el comunicado del club.\n\nEs una mecánica sencilla: el club ya dispone de los momentos, los contenidos que los ilustran y un canal propio para recoger el voto. El resultado proporciona una nueva noticia o contenido breve que puede recuperar a quien participó, aunque el club no publica el número de votos.",
       "results": "El club confirma el momento ganador de diciembre, pero no publica el número de votos.",
       "color": "#6c407d",
-      "image": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg?height=750&width=1200",
-      "imageCredit": "Imagen de la campaña",
-      "url": "https://www.fcbarcelona.com/en/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
+      "image": "",
+      "imageCredit": "",
+      "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4627583/la-victoria-contra-el-manchester-city-mejor-momento-de-diciembre",
       "sources": [],
       "analysis": "La oportunidad es convertir el voto en un hábito, no limitarlo a un premio puntual. Los resultados permiten conocer qué tipos de contenido despiertan mayor interés (jugadas, goles, paradas o historias de jugadores) y ajustar recomendaciones dentro del canal propio. La elección por sí sola no acredita una preferencia estable; conviene acumular interacciones con contexto y respetar los intereses explícitos.",
       "facts": [
@@ -285,13 +285,7 @@
           "label": "momentos candidatos"
         }
       ],
-      "gallery": [
-        {
-          "url": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg?height=750&width=1200",
-          "caption": "Imagen de la campaña",
-          "source": "https://www.fcbarcelona.com/en/news/4627583/win-over-manchester-city-voted-best-moment-of-december"
-        }
-      ],
+      "gallery": [],
       "idea": "Presentar una selección de jugadas y pedir al aficionado que elija su preferida.",
       "concept": {
         "title": "El momento del mes",
@@ -501,6 +495,10 @@
         {
           "label": "Premios de los 11 días",
           "url": "https://www.nottinghamforest.co.uk/news/2026/december/24/christmas-countdown---day-11/"
+        },
+        {
+          "label": "Publicación de la Premier League",
+          "url": "https://www.premierleague.com/en/news/4795817/christmas-countdown-is-now-on"
         }
       ],
       "color": "#00369e",
@@ -664,9 +662,9 @@
       "summary": "El carné de socio se distribuye principalmente a través de la app específica de socios.",
       "how": "El Barça comunica que el carné de socio 2027 se distribuye principalmente en formato digital mediante su aplicación de socios. Los socios pueden actualizar la app para encontrar el nuevo carné. La distribución física se mantiene como excepción para mayores de 70 años, atendiendo a distintos perfiles de adopción.\n\nLa digitalización del carné puede aumentar el uso de una aplicación de gestión del socio. No hay cifras públicas en el comunicado sobre activación del nuevo carné, adopción o ahorro frente al soporte físico.",
       "results": "No se han comunicado datos de descarga ni adopción.",
-      "url": "https://www.fcbarcelona.es/es/ficha/4613027/carnet-de-sociosocia-digital-2027",
-      "image": "https://www.fcbarcelona.com/fcbarcelona/photo/2026/11/27/1391f109-99ec-4857-8e03-896a5cc05c25/2606_Socis_Carnet_M-duls_Web_16_9_02_Online.jpg",
-      "imageCredit": "Imagen de la publicación original",
+      "url": "https://www.fcbarcelona.es/es/noticias/4613027/carnet-de-sociosocia-digital-2027",
+      "image": "",
+      "imageCredit": "",
       "sources": [],
       "color": "#00369e",
       "analysis": "El carné no es solo una credencial: puede ser una razón muy concreta para activar la cuenta digital. La adopción depende de la facilidad de vincular el número de socio, del acceso a la app y de la calidad de la ayuda. Mantener una alternativa para los usuarios que la necesitan reduce fricción; no conviene medir el éxito únicamente por la eliminación del formato físico.",
@@ -680,13 +678,7 @@
           "label": "excepción de envío físico"
         }
       ],
-      "gallery": [
-        {
-          "url": "https://www.fcbarcelona.com/fcbarcelona/photo/2026/11/27/1391f109-99ec-4857-8e03-896a5cc05c25/2606_Socis_Carnet_M-duls_Web_16_9_02_Online.jpg",
-          "caption": "Imagen de la publicación original",
-          "source": "https://www.fcbarcelona.es/es/ficha/4613027/carnet-de-sociosocia-digital-2027"
-        }
-      ],
+      "gallery": [],
       "idea": "Una ficha móvil con información de socio y acceso a sus servicios asociados.",
       "concept": {
         "title": "Carné digital",
